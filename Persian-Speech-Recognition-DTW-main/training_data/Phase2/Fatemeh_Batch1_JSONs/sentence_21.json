@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_21.wav",
+  "text": "sentence_21",
+  "duration": 3.904,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "بله",
+      "start_time": 1.027,
+      "end_time": 1.636
+    },
+    {
+      "word": "متشکرم",
+      "start_time": 1.644,
+      "end_time": 2.869
+    }
+  ]
+}

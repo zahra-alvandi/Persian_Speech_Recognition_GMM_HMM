@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_75.wav",
+  "text": "sentence_75",
+  "duration": 3.872,
+  "status": "دارای کلمه کلیدی",
+  "keywords": [
+    {
+      "word": "بله",
+      "start_time": 0.628,
+      "end_time": 1.093
+    },
+    {
+      "word": "سلام",
+      "start_time": 1.119,
+      "end_time": 1.446
+    }
+  ]
+}

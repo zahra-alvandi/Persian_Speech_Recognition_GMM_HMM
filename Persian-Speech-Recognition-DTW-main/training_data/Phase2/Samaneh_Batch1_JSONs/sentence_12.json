@@ -1,0 +1,23 @@
+{
+  "filename": "sentence_12.wav",
+  "text": "sentence_12",
+  "duration": 3.872,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "سلام",
+      "start_time": 0.219,
+      "end_time": 0.807
+    },
+    {
+      "word": "متشکرم",
+      "start_time": 1.042,
+      "end_time": 2.077
+    },
+    {
+      "word": "خداحافظ",
+      "start_time": 2.257,
+      "end_time": 3.143
+    }
+  ]
+}

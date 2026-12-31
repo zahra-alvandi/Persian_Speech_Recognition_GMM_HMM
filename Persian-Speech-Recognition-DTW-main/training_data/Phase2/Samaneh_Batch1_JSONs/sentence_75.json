@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_75.wav",
+  "text": "sentence_75",
+  "duration": 3.872,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "بله",
+      "start_time": 0.133,
+      "end_time": 0.69
+    },
+    {
+      "word": "بسيار عالي",
+      "start_time": 0.76,
+      "end_time": 1.756
+    }
+  ]
+}

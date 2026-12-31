@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_58.wav",
+  "text": "sentence_58",
+  "duration": 3.904,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "بله",
+      "start_time": 0.831,
+      "end_time": 1.271
+    },
+    {
+      "word": "بله",
+      "start_time": 2.0,
+      "end_time": 2.501
+    }
+  ]
+}

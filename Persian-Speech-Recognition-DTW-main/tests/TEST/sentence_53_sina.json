@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_91.wav",
+  "text": "sentence_91",
+  "duration": 3.872,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "خداحافظ",
+      "start_time": 0.869,
+      "end_time": 1.944
+    },
+    {
+      "word": "بسيار عالي",
+      "start_time": 2.797,
+      "end_time": 3.776
+    }
+  ]
+}

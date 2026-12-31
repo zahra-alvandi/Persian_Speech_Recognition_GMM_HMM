@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_78.wav",
+  "text": "sentence_78",
+  "duration": 3.968,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "سلام",
+      "start_time": 0.201,
+      "end_time": 0.763
+    },
+    {
+      "word": "خداحافظ",
+      "start_time": 0.763,
+      "end_time": 1.615
+    }
+  ]
+}

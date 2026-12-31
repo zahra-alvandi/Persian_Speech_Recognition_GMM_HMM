@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_69.wav",
+  "text": "sentence_69",
+  "duration": 3.84,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "بله",
+      "start_time": 0.723,
+      "end_time": 1.135
+    },
+    {
+      "word": "بله",
+      "start_time": 2.122,
+      "end_time": 2.697
+    }
+  ]
+}

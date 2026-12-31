@@ -1,0 +1,23 @@
+{
+  "filename": "sentence_51.wav",
+  "text": "sentence_51",
+  "duration": 3.904,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "بله",
+      "start_time": 1.2,
+      "end_time": 1.861
+    },
+    {
+      "word": "بله",
+      "start_time": 2.02,
+      "end_time": 2.697
+    },
+    {
+      "word": "سلام",
+      "start_time": 2.854,
+      "end_time": 3.669
+    }
+  ]
+}

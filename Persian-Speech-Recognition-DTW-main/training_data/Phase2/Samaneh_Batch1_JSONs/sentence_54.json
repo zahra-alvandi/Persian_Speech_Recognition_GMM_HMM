@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_54.wav",
+  "text": "sentence_54",
+  "duration": 3.904,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "خير",
+      "start_time": 0.158,
+      "end_time": 0.79
+    },
+    {
+      "word": "متشکرم",
+      "start_time": 2.102,
+      "end_time": 3.043
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_84.wav",
+  "text": "sentence_84",
+  "duration": 3.872,
+  "status": "دارای کلمه کلیدی",
+  "keywords": [
+    {
+      "word": "بسيار عالي",
+      "start_time": 0.792,
+      "end_time": 2.074
+    },
+    {
+      "word": "خداحافظ",
+      "start_time": 2.048,
+      "end_time": 3.08
+    }
+  ]
+}

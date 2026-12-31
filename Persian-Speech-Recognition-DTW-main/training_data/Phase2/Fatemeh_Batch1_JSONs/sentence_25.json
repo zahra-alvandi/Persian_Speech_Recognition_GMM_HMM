@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_25.wav",
+  "text": "sentence_25",
+  "duration": 3.904,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "سلام",
+      "start_time": 0.885,
+      "end_time": 1.683
+    },
+    {
+      "word": "خير",
+      "start_time": 1.675,
+      "end_time": 2.592
+    }
+  ]
+}

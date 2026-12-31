@@ -1,0 +1,13 @@
+{
+  "filename": "sentence_48.wav",
+  "text": "sentence_48",
+  "duration": 3.904,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "بسيار عالي",
+      "start_time": 1.583,
+      "end_time": 2.745
+    }
+  ]
+}

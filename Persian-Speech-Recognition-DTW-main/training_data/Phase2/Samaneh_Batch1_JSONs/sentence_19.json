@@ -1,0 +1,13 @@
+{
+  "filename": "sentence_19.wav",
+  "text": "sentence_19",
+  "duration": 3.968,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "سلام",
+      "start_time": 0.072,
+      "end_time": 0.683
+    }
+  ]
+}

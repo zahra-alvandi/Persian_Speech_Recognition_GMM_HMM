@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_35.wav",
+  "text": "sentence_35",
+  "duration": 3.872,
+  "status": "دارای کلمه کلیدی",
+  "keywords": [
+    {
+      "word": "متشکرم",
+      "start_time": 0.339,
+      "end_time": 1.847
+    },
+    {
+      "word": "خداحافظ",
+      "start_time": 1.863,
+      "end_time": 3.041
+    }
+  ]
+}

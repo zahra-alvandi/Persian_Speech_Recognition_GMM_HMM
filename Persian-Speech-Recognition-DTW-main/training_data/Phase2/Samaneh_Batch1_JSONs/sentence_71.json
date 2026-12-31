@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_71.wav",
+  "text": "sentence_71",
+  "duration": 3.904,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "خير",
+      "start_time": 0.142,
+      "end_time": 0.719
+    },
+    {
+      "word": "بسيار عالي",
+      "start_time": 1.328,
+      "end_time": 2.157
+    }
+  ]
+}

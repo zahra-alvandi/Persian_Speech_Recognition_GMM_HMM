@@ -1,0 +1,13 @@
+{
+  "filename": "sentence_10.wav",
+  "text": "sentence_10",
+  "duration": 3.904,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "متشکرم",
+      "start_time": 1.399,
+      "end_time": 2.497
+    }
+  ]
+}

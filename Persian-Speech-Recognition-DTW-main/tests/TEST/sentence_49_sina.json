@@ -1,0 +1,23 @@
+{
+  "filename": "sentence_87.wav",
+  "text": "sentence_87",
+  "duration": 3.872,
+  "status": "دارای کلمه کلیدی",
+  "keywords": [
+    {
+      "word": "بله",
+      "start_time": 0.301,
+      "end_time": 1.265
+    },
+    {
+      "word": "بله",
+      "start_time": 1.557,
+      "end_time": 1.988
+    },
+    {
+      "word": "بله",
+      "start_time": 2.392,
+      "end_time": 2.788
+    }
+  ]
+}

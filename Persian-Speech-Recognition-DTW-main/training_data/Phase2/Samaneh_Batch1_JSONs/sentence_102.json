@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_102.wav",
+  "text": "sentence_102",
+  "duration": 3.968,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "بسيار عالي",
+      "start_time": 0.0,
+      "end_time": 1.181
+    },
+    {
+      "word": "خداحافظ",
+      "start_time": 1.317,
+      "end_time": 2.241
+    }
+  ]
+}

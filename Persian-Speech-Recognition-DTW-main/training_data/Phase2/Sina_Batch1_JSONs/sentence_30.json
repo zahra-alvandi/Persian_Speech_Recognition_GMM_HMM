@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_30.wav",
+  "text": "sentence_30",
+  "duration": 3.872,
+  "status": "دارای کلمه کلیدی",
+  "keywords": [
+    {
+      "word": "بسيار عالي",
+      "start_time": 0.415,
+      "end_time": 1.644
+    },
+    {
+      "word": "متشکرم",
+      "start_time": 1.655,
+      "end_time": 2.685
+    }
+  ]
+}

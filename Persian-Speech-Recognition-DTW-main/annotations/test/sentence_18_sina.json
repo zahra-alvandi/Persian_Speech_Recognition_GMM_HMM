@@ -1,0 +1,23 @@
+{
+  "filename": "sentence_55.wav",
+  "text": "sentence_55",
+  "duration": 3.872,
+  "status": "دارای کلمه کلیدی",
+  "keywords": [
+    {
+      "word": "سلام",
+      "start_time": 0.938,
+      "end_time": 1.437
+    },
+    {
+      "word": "متشکرم",
+      "start_time": 1.48,
+      "end_time": 2.409
+    },
+    {
+      "word": "خداحافظ",
+      "start_time": 2.521,
+      "end_time": 3.579
+    }
+  ]
+}

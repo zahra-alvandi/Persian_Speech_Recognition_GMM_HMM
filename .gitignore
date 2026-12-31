@@ -1,0 +1,6 @@
+*.zip
+*.mat
+*.wav
+Dataset/
+Raw_Audio/
+MFCC_Features/

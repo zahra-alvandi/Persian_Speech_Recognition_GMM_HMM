@@ -1,0 +1,23 @@
+{
+  "filename": "sentence_63.wav",
+  "text": "sentence_63",
+  "duration": 3.872,
+  "status": "دارای کلمه کلیدی",
+  "keywords": [
+    {
+      "word": "بله",
+      "start_time": 0.663,
+      "end_time": 1.153
+    },
+    {
+      "word": "بسيار عالي",
+      "start_time": 1.248,
+      "end_time": 2.22
+    },
+    {
+      "word": "بله",
+      "start_time": 2.246,
+      "end_time": 2.771
+    }
+  ]
+}

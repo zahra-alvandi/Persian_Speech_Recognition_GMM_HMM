@@ -1,0 +1,13 @@
+{
+  "filename": "sentence_09.wav",
+  "text": "sentence_09",
+  "duration": 3.872,
+  "status": "دارای کلمه کلیدی",
+  "keywords": [
+    {
+      "word": "خير",
+      "start_time": 1.357,
+      "end_time": 1.796
+    }
+  ]
+}

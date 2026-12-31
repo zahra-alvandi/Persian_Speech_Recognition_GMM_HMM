@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_23.wav",
+  "text": "sentence_23",
+  "duration": 3.872,
+  "status": "دارای کلمه کلیدی",
+  "keywords": [
+    {
+      "word": "سلام",
+      "start_time": 0.877,
+      "end_time": 1.363
+    },
+    {
+      "word": "بله",
+      "start_time": 1.363,
+      "end_time": 2.006
+    }
+  ]
+}

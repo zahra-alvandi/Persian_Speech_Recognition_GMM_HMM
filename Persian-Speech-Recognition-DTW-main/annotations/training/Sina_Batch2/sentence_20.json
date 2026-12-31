@@ -1,0 +1,13 @@
+{
+  "filename": "sentence_20.wav",
+  "text": "sentence_20",
+  "duration": 5.376,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "بله",
+      "start_time": 0.797,
+      "end_time": 1.331
+    }
+  ]
+}

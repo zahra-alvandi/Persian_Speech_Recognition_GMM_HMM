@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_59.wav",
+  "text": "sentence_59",
+  "duration": 3.872,
+  "status": "دارای کلمه کلیدی",
+  "keywords": [
+    {
+      "word": "خير",
+      "start_time": 0.723,
+      "end_time": 1.213
+    },
+    {
+      "word": "بسيار عالي",
+      "start_time": 1.876,
+      "end_time": 2.745
+    }
+  ]
+}

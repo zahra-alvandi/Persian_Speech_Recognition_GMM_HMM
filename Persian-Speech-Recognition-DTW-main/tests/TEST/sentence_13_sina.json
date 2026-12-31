@@ -1,0 +1,28 @@
+{
+  "filename": "sentence_23.wav",
+  "text": "sentence_23",
+  "duration": 5.376,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "بله",
+      "start_time": 0.505,
+      "end_time": 1.007
+    },
+    {
+      "word": "متشکرم",
+      "start_time": 2.328,
+      "end_time": 3.274
+    },
+    {
+      "word": "بسيار عالي",
+      "start_time": 3.331,
+      "end_time": 4.207
+    },
+    {
+      "word": "خداحافظ",
+      "start_time": 4.271,
+      "end_time": 5.027
+    }
+  ]
+}

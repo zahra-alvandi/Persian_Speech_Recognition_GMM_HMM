@@ -1,0 +1,13 @@
+{
+  "filename": "sentence_68.wav",
+  "text": "sentence_68",
+  "duration": 3.872,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "خير",
+      "start_time": 0.376,
+      "end_time": 0.807
+    }
+  ]
+}

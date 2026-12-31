@@ -1,0 +1,23 @@
+{
+  "filename": "sentence_49.wav",
+  "text": "sentence_49",
+  "duration": 3.904,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "بسيار عالي",
+      "start_time": 0.897,
+      "end_time": 2.054
+    },
+    {
+      "word": "بله",
+      "start_time": 2.057,
+      "end_time": 2.651
+    },
+    {
+      "word": "متشکرم",
+      "start_time": 2.649,
+      "end_time": 3.868
+    }
+  ]
+}

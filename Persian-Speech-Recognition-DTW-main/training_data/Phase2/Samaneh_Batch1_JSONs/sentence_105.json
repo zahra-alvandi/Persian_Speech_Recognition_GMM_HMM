@@ -1,0 +1,18 @@
+{
+  "filename": "sentence_105.wav",
+  "text": "sentence_105",
+  "duration": 3.904,
+  "status": "Has keywords",
+  "keywords": [
+    {
+      "word": "خير",
+      "start_time": 0.032,
+      "end_time": 0.569
+    },
+    {
+      "word": "خداحافظ",
+      "start_time": 0.672,
+      "end_time": 1.525
+    }
+  ]
+}
